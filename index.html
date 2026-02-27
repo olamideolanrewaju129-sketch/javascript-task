@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Task 3</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>My name is <span style="color: blue;">Dauda </span> Mariam</h1>
+
+  <!-- DROPDOWN -->
+  <div class="dropdown">
+    <button id="dropdownBtn">About Me</button>
+    <div id="dropdownMenu" class="dropdown-menu">
+      <p>I'm a passionate web developer.</p>
+      <p>I enjoy creating interactive and responsive web applications.</p>
+      <p>I'm currently working on JavaScript projects.</p>
+    </div>
+  </div>
+
+  <!-- MODAL -->
+  <button id="openModal">Open This</button>
+
+  <div id="modal" class="modal">
+    <div class="modal-content">
+      <span id="closeModal">&times;</span>
+      <h2>My Information</h2>
+      <p>Name: Dauda Mariam</p>
+      <p>Occupation: Web Developer</p>
+      <p>Location: Nigeria</p>
+    </div>
+  </div>
+
+  <!-- FORM -->
+  <form id="contactForm">
+    <h2>Contact Me</h2>
+    <input type="text" id="name" placeholder="Enter your name">
+    <input type="email" id="email" placeholder="Enter your email">
+    <button type="submit">Submit</button>
+    <p id="formMessage"></p>
+  </form>
+
+  <script src="script.js"></script>
+</body>
+</html>
